@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Nosso Amor 💜</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            background: linear-gradient(to bottom, #e0c3fc, #8ec5fc);
+            color: #4b0082;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            padding: 50px 20px;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+        }
+        #days {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #9400d3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kevilla, meu amor 💜</h1>
+        <img src="sua-foto.jpg" alt="Nós dois">
+        <p>Desde que começamos nosso namoro, cada dia é mais especial...</p>
+        <div id="days">0</div>
+        <p>dias de amor, risadas e momentos inesquecíveis!</p>
+        <p>Te amo eternamente 💜</p>
+    </div>
+
+    <script>
+        // Data do início do namoro
+        const startDate = new Date("2024-12-18T00:00:00");
+        const daysElement = document.getElementById("days");
+
+        function updateDays() {
+            const now = new Date();
+            const diffTime = now - startDate; // diferença em milissegundos
+            const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            daysElement.textContent = diffDays;
+        }
+
+        updateDays();
+        setInterval(updateDays, 1000 * 60 * 60); // atualiza a cada hora
+    </script>
+</body>
+</html>
